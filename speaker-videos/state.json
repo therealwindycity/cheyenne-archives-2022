@@ -571,6 +571,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-City_Council_Meeting_8-8-22": {
+      "identifier": "cochwy-City_Council_Meeting_8-8-22",
+      "date": "2022-08-09",
+      "title": "City Council Meeting 8-8-22",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-08-09-ting_8-8-22",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-08-09-ting_8-8-22",
+      "index_path": "speaker-videos/2022-08-09_City_Council_Meeting_8-8-22/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-08-09_City_Council_Meeting_8-8-22/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
