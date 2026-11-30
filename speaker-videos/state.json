@@ -545,6 +545,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Public_Services_Committee_Meeting_08-15-22": {
+      "identifier": "cochwy-Public_Services_Committee_Meeting_08-15-22",
+      "date": "2022-08-17",
+      "title": "Public Services Committee Meeting 08-15-22",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-08-17-ng_08-15-22",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-08-17-ng_08-15-22",
+      "index_path": "speaker-videos/2022-08-17_Public_Services_Committee_Meeting_08-15-22/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-08-17_Public_Services_Committee_Meeting_08-15-22/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
