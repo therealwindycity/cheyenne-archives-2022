@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-City_of_Cheyenne_Declares_July_13th_WyoGives_Day",
+  "title": "City of Cheyenne Declares July 13th WyoGives Day",
+  "date": "2022-07-07",
+  "season": 11,
+  "repo": "therealwindycity/cheyenne-archives-2022",
+  "release_tag": "speaker-videos-2022-07-07-yoGives_Day",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-07-07-yoGives_Day",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_of_Cheyenne_Declares_July_13th_WyoGives_Day",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_of_Cheyenne_Declares_July_13th_WyoGives_Day/City_of_Cheyenne_Declares_July_13th_WyoGives_Day.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 31073298,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/download/speaker-videos-2022-07-07-yoGives_Day/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
