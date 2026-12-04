@@ -844,6 +844,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Cheyenne_Chamber_of_Commerce_-_Person_of_the_Year_Award": {
+      "identifier": "cochwy-Cheyenne_Chamber_of_Commerce_-_Person_of_the_Year_Award",
+      "date": "2022-06-21",
+      "title": "Cheyenne Chamber of Commerce - Person of the Year Award",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-06-21-_Year_Award",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-06-21-_Year_Award",
+      "index_path": "speaker-videos/2022-06-21_Cheyenne_Chamber_of_Commerce_-_Person_of_the_Year/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-06-21_Cheyenne_Chamber_of_Commerce_-_Person_of_the_Year/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
