@@ -792,6 +792,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Zoning_Code_Enforcement_Annexation_06-24-22": {
+      "identifier": "cochwy-Work_Session_-_Zoning_Code_Enforcement_Annexation_06-24-22",
+      "date": "2022-06-25",
+      "title": "Work Session - Zoning Code Enforcement/Annexation 06-24-22",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-06-25-on_06-24-22",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-06-25-on_06-24-22",
+      "index_path": "speaker-videos/2022-06-25_Work_Session_-_Zoning_Code_Enforcement_Annexation/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-06-25_Work_Session_-_Zoning_Code_Enforcement_Annexation/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
