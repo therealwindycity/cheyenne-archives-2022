@@ -753,6 +753,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-7-1-22_KLWY-FOX_27_Mayor_Collins_Interview": {
+      "identifier": "cochwy-7-1-22_KLWY-FOX_27_Mayor_Collins_Interview",
+      "date": "2022-07-06",
+      "title": "7-1-22 KLWY-FOX 27 Mayor Collins Interview",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-07-06-s_Interview",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-07-06-s_Interview",
+      "index_path": "speaker-videos/2022-07-06_7-1-22_KLWY-FOX_27_Mayor_Collins_Interview/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-07-06_7-1-22_KLWY-FOX_27_Mayor_Collins_Interview/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
