@@ -909,6 +909,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Barriers_to_Housing_Development": {
+      "identifier": "cochwy-Work_Session_-_Barriers_to_Housing_Development",
+      "date": "2022-05-20",
+      "title": "Work Session - Barriers to Housing Development",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-05-20-Development",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-05-20-Development",
+      "index_path": "speaker-videos/2022-05-20_Work_Session_-_Barriers_to_Housing_Development/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-05-20_Work_Session_-_Barriers_to_Housing_Development/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
