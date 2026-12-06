@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Budget_Work_Session_-_Public_Works",
+  "title": "Budget Work Session - Public Works",
+  "date": "2022-05-12",
+  "season": 11,
+  "repo": "therealwindycity/cheyenne-archives-2022",
+  "release_tag": "speaker-videos-2022-05-12-ublic_Works",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-05-12-ublic_Works",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Budget_Work_Session_-_Public_Works",
+  "archive_stream_url": "https://archive.org/download/cochwy-Budget_Work_Session_-_Public_Works/Budget_Work_Session_-_Public_Works.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 369002602,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/download/speaker-videos-2022-05-12-ublic_Works/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
