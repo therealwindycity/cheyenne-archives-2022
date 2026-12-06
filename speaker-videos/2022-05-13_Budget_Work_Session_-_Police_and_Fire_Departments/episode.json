@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Budget_Work_Session_-_Police_and_Fire_Departments",
+  "title": "Budget Work Session - Police and Fire Departments",
+  "date": "2022-05-13",
+  "season": 11,
+  "repo": "therealwindycity/cheyenne-archives-2022",
+  "release_tag": "speaker-videos-2022-05-13-Departments",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-05-13-Departments",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Budget_Work_Session_-_Police_and_Fire_Departments",
+  "archive_stream_url": "https://archive.org/download/cochwy-Budget_Work_Session_-_Police_and_Fire_Departments/Budget_Work_Session_-_Police_and_Fire_Departments.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 313201060,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/download/speaker-videos-2022-05-13-Departments/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
