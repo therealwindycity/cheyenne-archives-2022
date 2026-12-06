@@ -1039,6 +1039,13 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_City_Attorney_Human_Resources_Municipal_Court_Youth_Alternatives": {
+      "identifier": "cochwy-Work_Session_-_City_Attorney_Human_Resources_Municipal_Court_Youth_Alternatives",
+      "status": "error",
+      "date": "2022-05-07",
+      "attempts": 1,
+      "error": "GitHub API POST https://api.github.com/repos/therealwindycity/cheyenne-archives-2022/releases -> HTTP 422: {\"message\":\"Validation Failed\",\"errors\":[{\"resource\":\"Release\",\"code\":\"already_exists\",\"field\":\"tag_name\"}],\"documentation_url\":\"https://docs.github.com/rest/releases/releases#create-a-release\",\"status\":\"422\"}"
     }
   }
 }
