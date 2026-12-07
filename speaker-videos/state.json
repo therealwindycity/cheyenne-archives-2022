@@ -1042,10 +1042,16 @@
     },
     "cochwy-Work_Session_-_City_Attorney_Human_Resources_Municipal_Court_Youth_Alternatives": {
       "identifier": "cochwy-Work_Session_-_City_Attorney_Human_Resources_Municipal_Court_Youth_Alternatives",
-      "status": "error",
       "date": "2022-05-07",
-      "attempts": 1,
-      "error": "GitHub API POST https://api.github.com/repos/therealwindycity/cheyenne-archives-2022/releases -> HTTP 422: {\"message\":\"Validation Failed\",\"errors\":[{\"resource\":\"Release\",\"code\":\"already_exists\",\"field\":\"tag_name\"}],\"documentation_url\":\"https://docs.github.com/rest/releases/releases#create-a-release\",\"status\":\"422\"}"
+      "title": "Work Session - City Attorney, Human Resources, Municipal Court, Youth Alternatives",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-05-07-lternatives",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-05-07-lternatives",
+      "index_path": "speaker-videos/2022-05-07_Work_Session_-_City_Attorney_Human_Resources_Muni/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-05-07_Work_Session_-_City_Attorney_Human_Resources_Muni/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     },
     "cochwy-Work_Session_-_Budget-Mayor_Compliance_IT_City_Clerk_City_Treasurer": {
       "identifier": "cochwy-Work_Session_-_Budget-Mayor_Compliance_IT_City_Clerk_City_Treasurer",
