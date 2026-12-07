@@ -1104,6 +1104,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Public_Access_Channel": {
+      "identifier": "cochwy-Public_Access_Channel",
+      "date": "2022-04-27",
+      "title": "Public Access Channel",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-04-27-ess_Channel",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-04-27-ess_Channel",
+      "index_path": "speaker-videos/2022-04-27_Public_Access_Channel/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-04-27_Public_Access_Channel/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
