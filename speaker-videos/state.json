@@ -1065,6 +1065,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Budget_overview_with_Mayor_and_City_Treasurer": {
+      "identifier": "cochwy-Work_Session_-_Budget_overview_with_Mayor_and_City_Treasurer",
+      "date": "2022-05-04",
+      "title": "Work Session - Budget overview with Mayor and City Treasurer",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-05-04-y_Treasurer",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-05-04-y_Treasurer",
+      "index_path": "speaker-videos/2022-05-04_Work_Session_-_Budget_overview_with_Mayor_and_Cit/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-05-04_Work_Session_-_Budget_overview_with_Mayor_and_Cit/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
