@@ -1130,6 +1130,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Committee_of_the_Whole": {
+      "identifier": "cochwy-Committee_of_the_Whole",
+      "date": "2022-04-21",
+      "title": "Committee of the Whole",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-04-21-f_the_Whole",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-04-21-f_the_Whole",
+      "index_path": "speaker-videos/2022-04-21_Committee_of_the_Whole/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-04-21_Committee_of_the_Whole/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
