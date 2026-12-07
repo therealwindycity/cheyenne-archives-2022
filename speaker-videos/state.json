@@ -1156,6 +1156,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Future_Capital_Construction_Pavement_Maintenance_Projects": {
+      "identifier": "cochwy-Work_Session_-_Future_Capital_Construction_Pavement_Maintenance_Projects",
+      "date": "2022-04-15",
+      "title": "Work Session - Future Capital Construction & Pavement Maintenance Projects",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-04-15-ce_Projects",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-04-15-ce_Projects",
+      "index_path": "speaker-videos/2022-04-15_Work_Session_-_Future_Capital_Construction_Paveme/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-04-15_Work_Session_-_Future_Capital_Construction_Paveme/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
