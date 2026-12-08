@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-City_Council_Meeting",
+  "title": "City Council Meeting",
+  "date": "2022-04-11",
+  "season": 11,
+  "repo": "therealwindycity/cheyenne-archives-2022",
+  "release_tag": "speaker-videos-2022-04-11-cil_Meeting",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-04-11-cil_Meeting",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_Council_Meeting",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_Council_Meeting/City_Council_Meeting.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Meeting_Chair",
+      "clips_count": 1,
+      "size_bytes": 415518939,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/download/speaker-videos-2022-04-11-cil_Meeting/Speaker_01_Meeting_Chair_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
