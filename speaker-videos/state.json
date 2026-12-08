@@ -1208,6 +1208,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Animals_at-large_and_animal_waste": {
+      "identifier": "cochwy-Animals_at-large_and_animal_waste",
+      "date": "2022-03-31",
+      "title": "Animals at-large and animal waste",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-03-31-nimal_waste",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-03-31-nimal_waste",
+      "index_path": "speaker-videos/2022-03-31_Animals_at-large_and_animal_waste/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-03-31_Animals_at-large_and_animal_waste/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
