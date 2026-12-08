@@ -1234,6 +1234,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Be_a_Part_of_Your_City_-_Nathan": {
+      "identifier": "cochwy-Be_a_Part_of_Your_City_-_Nathan",
+      "date": "2022-03-23",
+      "title": "Be a Part of Your City - Nathan",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-03-23-ty_-_Nathan",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-03-23-ty_-_Nathan",
+      "index_path": "speaker-videos/2022-03-23_Be_a_Part_of_Your_City_-_Nathan/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-03-23_Be_a_Part_of_Your_City_-_Nathan/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
