@@ -1247,6 +1247,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Be_a_Part_of_Your_City_-_Sam": {
+      "identifier": "cochwy-Be_a_Part_of_Your_City_-_Sam",
+      "date": "2022-03-23",
+      "title": "Be a Part of Your City - Sam",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-03-23-_City_-_Sam",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-03-23-_City_-_Sam",
+      "index_path": "speaker-videos/2022-03-23_Be_a_Part_of_Your_City_-_Sam/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-03-23_Be_a_Part_of_Your_City_-_Sam/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
