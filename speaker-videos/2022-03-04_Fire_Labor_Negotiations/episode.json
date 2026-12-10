@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Fire_Labor_Negotiations",
+  "title": "Fire Labor Negotiations",
+  "date": "2022-03-04",
+  "season": 11,
+  "repo": "therealwindycity/cheyenne-archives-2022",
+  "release_tag": "speaker-videos-2022-03-04-egotiations",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-03-04-egotiations",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Fire_Labor_Negotiations",
+  "archive_stream_url": "https://archive.org/download/cochwy-Fire_Labor_Negotiations/Fire_Labor_Negotiations.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 204912619,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/download/speaker-videos-2022-03-04-egotiations/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
