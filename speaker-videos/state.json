@@ -1325,6 +1325,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Fire_Labor_Negotiations": {
+      "identifier": "cochwy-Fire_Labor_Negotiations",
+      "date": "2022-03-04",
+      "title": "Fire Labor Negotiations",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-03-04-egotiations",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-03-04-egotiations",
+      "index_path": "speaker-videos/2022-03-04_Fire_Labor_Negotiations/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-03-04_Fire_Labor_Negotiations/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
