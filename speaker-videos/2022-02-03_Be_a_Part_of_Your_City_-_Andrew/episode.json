@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Be_a_Part_of_Your_City_-_Andrew",
+  "title": "Be a Part of Your City - Andrew",
+  "date": "2022-02-03",
+  "season": 11,
+  "repo": "therealwindycity/cheyenne-archives-2022",
+  "release_tag": "speaker-videos-2022-02-03-ty_-_Andrew",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-02-03-ty_-_Andrew",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Be_a_Part_of_Your_City_-_Andrew",
+  "archive_stream_url": "https://archive.org/download/cochwy-Be_a_Part_of_Your_City_-_Andrew/Be_a_Part_of_Your_City_-_Andrew.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 3325773,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/download/speaker-videos-2022-02-03-ty_-_Andrew/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
