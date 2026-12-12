@@ -1455,6 +1455,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Be_a_Part_of_Your_City_-_Zack": {
+      "identifier": "cochwy-Be_a_Part_of_Your_City_-_Zack",
+      "date": "2022-02-03",
+      "title": "Be a Part of Your City - Zack",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-02-03-City_-_Zack",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-02-03-City_-_Zack",
+      "index_path": "speaker-videos/2022-02-03_Be_a_Part_of_Your_City_-_Zack/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-02-03_Be_a_Part_of_Your_City_-_Zack/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
