@@ -1442,6 +1442,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Be_a_Part_of_Your_City_-_Jade": {
+      "identifier": "cochwy-Be_a_Part_of_Your_City_-_Jade",
+      "date": "2022-02-03",
+      "title": "Be a Part of Your City - Jade",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-02-03-City_-_Jade",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-02-03-City_-_Jade",
+      "index_path": "speaker-videos/2022-02-03_Be_a_Part_of_Your_City_-_Jade/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-02-03_Be_a_Part_of_Your_City_-_Jade/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
