@@ -1507,6 +1507,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Crow_Creek_Revival": {
+      "identifier": "cochwy-Work_Session_-_Crow_Creek_Revival",
+      "date": "2022-01-14",
+      "title": "Work Session - Crow Creek Revival",
+      "repo": "therealwindycity/cheyenne-archives-2022",
+      "release_tag": "speaker-videos-2022-01-14-eek_Revival",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2022/releases/tag/speaker-videos-2022-01-14-eek_Revival",
+      "index_path": "speaker-videos/2022-01-14_Work_Session_-_Crow_Creek_Revival/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2022-01-14_Work_Session_-_Crow_Creek_Revival/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
